@@ -1,0 +1,17 @@
+[project]
+name = "datapp"
+version = "0.1.0"
+description = "Análisis de datos delictivos con visualizaciones basadas en principios de Tufte, Lupi y Cairo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "numpy",
+    "markdown",
+    "xhtml2pdf",
+]
+
+[project.scripts]
+datapp = "datApp.main:main"
